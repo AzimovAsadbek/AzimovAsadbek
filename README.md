@@ -1,6 +1,6 @@
 [![Asadbek Azimov — Full-Stack Developer](./assets/header.svg)](https://asadbekazimov.uz/)
 
-**[Portfolio](https://asadbekazimov.uz/)** · [Résumé (PDF)](https://asadbekazimov.uz/Asadbek-Azimov-CV-en.pdf) · [LinkedIn](https://www.linkedin.com/in/asadbek-azimov/) &emsp; **English** · [O‘zbekcha](https://github.com/AzimovAsadbek/AzimovAsadbek/blob/main/README.uz.md) · [Русский](https://github.com/AzimovAsadbek/AzimovAsadbek/blob/main/README.ru.md)
+**[Portfolio](https://asadbekazimov.uz/)** · [Résumé (PDF)](https://asadbekazimov.uz/Asadbek-Azimov-CV-en.pdf) · [LinkedIn](https://www.linkedin.com/in/asadbek-azimov/) &emsp; **English** · [O‘zbekcha](https://github.com/AzimovAsadbek/AzimovAsadbek/blob/main/README.uz.md) · [Русский](https://github.com/AzimovAsadbek/AzimovAsadbek/blob/main/README.ru.md)
 
 I build web applications at **AbexLab** and teach web development and robotics at **Robbit**.
 

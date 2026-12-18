@@ -1,6 +1,6 @@
 [![Asadbek Azimov — Full-stack dasturchi](./assets/header.svg)](https://asadbekazimov.uz/uz)
 
-**[Portfolio](https://asadbekazimov.uz/uz)** · [Rezyume (PDF)](https://asadbekazimov.uz/Asadbek-Azimov-CV-uz.pdf) · [LinkedIn](https://www.linkedin.com/in/asadbek-azimov/) &emsp; [English](https://github.com/AzimovAsadbek) · **O‘zbekcha** · [Русский](https://github.com/AzimovAsadbek/AzimovAsadbek/blob/main/README.ru.md)
+**[Portfolio](https://asadbekazimov.uz/uz)** · [Rezyume (PDF)](https://asadbekazimov.uz/Asadbek-Azimov-CV-uz.pdf) · [LinkedIn](https://www.linkedin.com/in/asadbek-azimov/) &emsp; [English](https://github.com/AzimovAsadbek) · **O‘zbekcha** · [Русский](https://github.com/AzimovAsadbek/AzimovAsadbek/blob/main/README.ru.md)
 
 **AbexLab** kompaniyasida full-stack dasturchi bo‘lib ishlayman. **Robbit** o‘quv markazida veb-dasturlash va robototexnikadan dars beraman.
 

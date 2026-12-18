@@ -1,6 +1,6 @@
 [![Asadbek Azimov — Фулстек-разработчик](./assets/header.svg)](https://asadbekazimov.uz/ru)
 
-**[Portfolio](https://asadbekazimov.uz/ru)** · [Резюме (PDF)](https://asadbekazimov.uz/Asadbek-Azimov-CV-ru.pdf) · [LinkedIn](https://www.linkedin.com/in/asadbek-azimov/) &emsp; [English](https://github.com/AzimovAsadbek) · [O‘zbekcha](https://github.com/AzimovAsadbek/AzimovAsadbek/blob/main/README.uz.md) · **Русский**
+**[Portfolio](https://asadbekazimov.uz/ru)** · [Резюме (PDF)](https://asadbekazimov.uz/Asadbek-Azimov-CV-ru.pdf) · [LinkedIn](https://www.linkedin.com/in/asadbek-azimov/) &emsp; [English](https://github.com/AzimovAsadbek) · [O‘zbekcha](https://github.com/AzimovAsadbek/AzimovAsadbek/blob/main/README.uz.md) · **Русский**
 
 Я фулстек-разработчик в **AbexLab**. Живу в Намангане, Узбекистан. В учебном центре **Robbit** преподаю веб-разработку и робототехнику.
 
